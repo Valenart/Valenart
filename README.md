@@ -5,7 +5,7 @@
   <!-- Intro -->
   <div align="center">
     <h1>👋 Olá! Eu sou Richard Valentim</h1>
-    <h2>Front-End Developer | Design e Desenvolvimento</h2>
+    <h2>Front-End Developer | Desenvolvimento</h2>
     <p>
       Tenho 22 anos e sou formado em Análise e Desenvolvimento de Sistemas. Atualmente,
       desenvolvo aplicações web usando React, PHP, Next.js e banco de dados como MySQL e PostgreSQL.
